@@ -6,7 +6,7 @@ Documentation and lab notes for 20 hands-on security exercises completed during 
 
 ## Program & Exercise Provenance
 
-These modules document laboratory coursework and practical exercises completed as part of the Elevate Labs training curriculum. Exercises utilize open-source security tools (Nmap, Wireshark, UFW, OpenSSL) against simulated targets. Referenced walkthrough materials and screenshots in Day-3 are attributed to their original source ([@laaaaaarry](https://github.com/laaaaaarry/Vulnerability-Management)).
+These modules document laboratory coursework and practical exercises completed as part of the Elevate Labs training curriculum. Exercises utilize open-source security tools (Nmap, Wireshark, UFW, OpenSSL) against simulated targets.
 
 ---
 
