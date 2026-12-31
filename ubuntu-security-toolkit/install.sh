@@ -197,7 +197,7 @@ printf 'Already installed: %s\n' "${#ALREADY_INSTALLED[@]}"
 printf 'Available to install: %s\n' "${#TO_INSTALL[@]}"
 printf 'Unavailable: %s\n' "${#UNAVAILABLE[@]}"
 
-if (("${#TO_INSTALL[@]}" == 0)); then
+if [[ "${#TO_INSTALL[@]}" -eq 0 ]]; then
     printf '\nNo additional APT packages are available to install.\n'
     printf 'Inventory: %s\n' "$REPORT_FILE"
     exit 0
