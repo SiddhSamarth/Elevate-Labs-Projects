@@ -16,6 +16,14 @@ A self-contained, tested example is available in [detection-lab](./detection-lab
 
 See also the reviewed [phishing analysis](./Email%20Phishing%20Analysis%20(Day-2).md), [vulnerability assessment](./Vulnerability-Assessment%20(Day-3).md) and [incident-response simulation](./Incident%20Response%20%26%20Security%20Breach%20Simulation.md).
 
+## Ubuntu Security Toolkit
+
+A separate Ubuntu-native toolkit project is included in [ubuntu-security-toolkit/](./ubuntu-security-toolkit/README.md). It provides an APT-only installer, dry-run mode, installation guide, and package catalog. It does not add Kali repositories or claim to reproduce the complete Kali package set.
+
+See the [toolkit installation guide](./ubuntu-security-toolkit/INSTALLATION.md) and [package catalog](./ubuntu-security-toolkit/PACKAGE-CATALOG.md).
+
+---
+
 ## Laboratory Index & Master Table of Contents
 
 The 20 modules and project artifacts are organized across 5 core cybersecurity domains:
